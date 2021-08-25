@@ -11,3 +11,15 @@ Subject - "math, chemistry, physics
 Chapter name - all subjects basic class ;one subjects 1:15hours
 Topics -  chemistry me Atomic mass unit  math me subset, operation of set ,type of interval and number system; physics me physical quantity,vectors 
 2question only e.g.
+
+24-08-2021
+Report card "shivanand"
+Subject - "date 24/08/21 aaj maine kuchh nahi pana
+
+25-08-2021
+
+Report card "shivanand"
+Subject - "math,physics and chemistry live clasd"
+Chapter name - "chemistry me atomic weight; physics me addition of vector; math me basic concept"
+Topics - "25/08/21"
+Total no. Of questions solved - " today 20 question slove"
