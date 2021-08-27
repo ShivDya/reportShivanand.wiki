@@ -23,3 +23,10 @@ Subject - "math,physics and chemistry live clasd"
 Chapter name - "chemistry me atomic weight; physics me addition of vector; math me basic concept"
 Topics - "25/08/21"
 Total no. Of questions solved - " today 20 question slove"
+
+26-08-2021
+Report card "shivanand"
+Subject - "math,physics and chemistry live clasd"
+Chapter name - "chemistry me mole; physics me realtant formula; math me competing square"
+Topics - "26/08/21"
+Total no. Of questions solved - " today 10 question slove"
