@@ -30,3 +30,8 @@ Subject - "math,physics and chemistry live clasd"
 Chapter name - "chemistry me mole; physics me realtant formula; math me competing square"
 Topics - "26/08/21"
 Total no. Of questions solved - " today 10 question slove"
+Date - 27/08/21
+Report Card - shivanand
+Subject - math
+Chapter & topic Name -method of interval
+Question solved -10 Q.  solve; basic concept of chapter name
