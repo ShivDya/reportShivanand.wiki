@@ -35,3 +35,15 @@ Report Card - shivanand
 Subject - math
 Chapter & topic Name -method of interval
 Question solved -10 Q.  solve; basic concept of chapter name
+
+Date - 28/08/21
+Report Card - your name shivanand
+Subject - math, chemistry, physics chemistry not live class
+Chapter & topic Name -math me exponential and logarithmic; phy me vector par Q.
+Question solved -30
+
+Date - 29/08/21
+Report Card - shivanand
+Subject - chemistry
+Chapter & topic Name -mole
+Question solved -5
